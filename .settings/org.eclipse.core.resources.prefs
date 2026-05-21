@@ -1,0 +1,6 @@
+eclipse.preferences.version=1
+encoding//src/main/java/com/pcos/dao/PatientDAO.java=UTF-8
+encoding//src/main/java/com/pcos/servlet/LoginServlet.java=UTF-8
+encoding//src/main/java/com/pcos/servlet/UserAddPatientServlet.java=UTF-8
+encoding//src/main/webapp/viewPatients.jsp=UTF-8
+encoding/<project>=windows-1252
